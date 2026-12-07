@@ -39,6 +39,7 @@ Thumbs.db
 # Config
 .repoflow/
 config.local.json
+config.json
 
 # Logs
 *.log
@@ -52,4 +53,3 @@ config.local.json
 outputs/
 *.html
 logo_*.png
-
